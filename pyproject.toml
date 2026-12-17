@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "slm4mhealth"
+version = "1.0.0"
+description = "Mobilizing Patient Outcome Analysis by Small Language Models (IEEE ICHI 2027)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "accelerate>=1.5.0",
+    "bitsandbytes>=0.45.0",
+    "huggingface-hub>=0.30.0",
+    "lightning>=2.5.0",
+    "numpy>=2.0.0",
+    "pandas>=2.2.0",
+    "peft>=0.15.0",
+    "pyarrow>=15.0.0",
+    "scikit-learn>=1.5.0",
+    "sentence-transformers>=3.4.0",
+    "torch>=2.5.0",
+    "tqdm>=4.66.0",
+    "transformers>=4.51.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
